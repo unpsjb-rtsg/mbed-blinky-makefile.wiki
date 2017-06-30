@@ -1,4 +1,4 @@
-Esta guía describe como importar el proyecto en [Eclipse](http://www.eclipse.org).
+Esta guía describe como importar el proyecto en [Eclipse](http://www.eclipse.org). Se supone se tiene instalado Eclipse CDT con las extensiones [GNU ARM Eclipse](gnuarmeclipse.github.io/).
 
 ---
 
